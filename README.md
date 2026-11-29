@@ -15,7 +15,13 @@ Key Features:
 
 🌍 Proxy Support & ETA Tracking: Built-in support for proxy rotation and real-time ETA, speed, and progress tracking.
 
+Native Gofile Resolution: Mainstream download managers often break when Gofile updates its API or security tokens, resulting in useless 50KB HTML file downloads. Edownloader communicates directly with the Gofile API to generate guest tokens and safely extract the true CDN link in the background.
 
+Zero Bloatware & 100% Transparency: IDM is paid (or requires cracking), JDownloader 2 relies on Java and feels heavy, and many free managers contain ads or telemetry. Edownloader is a pure, lightweight Python script. In the piracy and modding scene, being able to read the source code provides unmatched security and trust.
+
+Aggressive Rate-Limit Handling (Anti-429): Free file hosts often temporarily ban (Error 429) or drop (50x Errors) connections with too many requests. Instead of aborting the download, this script uses an exponential backoff system to automatically calculate safe wait times and retry without triggering permanent blocks.
+
+SSD Optimization for Huge Files (Repacks): Standard downloaders often freeze the PC at 99% while stitching together dozens of chunks for a 100GB file due to disk I/O saturation. Edownloader uses an optimized 16MB memory buffer that leverages modern NVMe/SSD speeds, preventing bottlenecks and drastically reducing disk wear.
 
 Transparency and Security:
 If you don't trust downloading the .exe file directly (totally understandable, given the amount of malware floating around the cracked games scene), I have also included the original Python source code (Edownloader.py). You can open it with any text editor, check line-by-line exactly how it was programmed, and if you prefer, run it or compile it yourself.
